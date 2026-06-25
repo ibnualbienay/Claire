@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+
+    <title>Clairé - Profile</title>
+</head>
+
+<body class="bg-stone-100 text-black">
+
+    <nav class="flex justify-between px-10 py-6 bg-white">
+        <div class="font-serif text-xl tracking-widest">
+            Clairé
+        </div>
+
+        <div class="flex gap-8 text-xs tracking-widest">
+
+            <a href="home.html">
+                PRODUCT
+            </a>
+
+            <a href="cart.html">
+                CART
+            </a>
+
+        </div>
+
+    </nav>
+
+    <section class="px-10 py-10 flex gap-6">
+        <div class="w-64 bg-white p-5">
+
+            <div class="flex gap-3 items-center mb-8">
+
+                <img src="https://i.pinimg.com/736x/41/da/65/41da65725ea8791bebbf99745d99752c.jpg"
+                    class="w-14 h-14 rounded-full object-cover">
+
+                <div>
+                    <h3 id="username" class="text-sm font-bold">
+                        User
+                    </h3>
+
+                    <p id="email" class="text-xs text-stone-500">
+                        email
+                    </p>
+
+                </div>
+
+
+            </div>
+
+            <div class="text-xs tracking-widest space-y-5">
+
+                <p class="border-l-2 pl-3">
+                    ACCOUNT OVERVIEW
+                </p>
+
+                <p>
+                    MY ORDERS
+                </p>
+
+                <p>
+                    PAYMENT METHODS
+                </p>
+
+
+                <p>
+                    ADDRESS BOOK
+                </p>
+
+
+                <p>
+                    CONTACT
+                </p>
+
+
+                <p onclick="logout()" class="cursor-pointer text-red-500">
+                    SIGN OUT
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+        <div class="flex-1 bg-white p-8">
+
+            <h1 class="text-xl font-serif tracking-widest mb-8">
+                MY ACCOUNT
+            </h1>
+
+            <div class="border p-5 mb-5">
+
+                <h2 class="text-xs tracking-widest mb-4">
+                    PROFILE INFORMATION
+                </h2>
+
+                <p class="text-sm">
+                    Name :
+                    <span id="name2">
+                        User
+                    </span>
+                </p>
+
+
+                <p class="text-sm mt-2">
+                    Email :
+                    <span id="email2">
+                        email
+                    </span>
+                </p>
+
+
+            </div>
+
+            <div class="border p-5">
+
+                <h2 class="text-xs tracking-widest mb-4">
+                    ADDRESS
+                </h2>
+
+                <p class="text-sm text-stone-500">
+                    Indonesia, West Java
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="./profile.js"></script>
+
+
+</body>
+
+</html>

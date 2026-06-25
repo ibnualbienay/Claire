@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Clairé</title>
+</head>
+
+<body class="bg-white text-black">
+
+    <nav class="flex justify-between items-center px-10 py-6 border-b border-stone-100">
+
+        <div class="text-xl font-serif tracking-widest">
+            Clairé
+        </div>
+
+        <div class="flex gap-8 text-xs tracking-widest">
+
+            <a href="home.html" class="hover:opacity-50">
+                PRODUCT
+            </a>
+
+            <a href="profile.html" class="hover:opacity-50">
+                PROFILE
+            </a>
+
+        </div>
+
+    </nav>
+
+    <section class="px-10 py-16">
+
+        <h1 class="text-xs tracking-widest text-stone-500 mb-10">
+            YOUR CART
+        </h1>
+
+        <div class="flex gap-4 mb-8">
+
+            <button id="delete-selected" class="border px-4 py-2 text-xs tracking-widest">
+                DELETE SELECTED
+            </button>
+
+        </div>
+
+        <div id="cart-list" class="flex flex-col gap-6">
+        </div>
+
+    </section>
+
+    <script src="./cart.js"></script>
+
+</body>
+
+</html>

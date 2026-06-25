@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Clairé</title>
+</head>
+
+<body class="bg-white min-h-screen">
+
+    <div class="max-w-sm ml-24 pt-24">
+        <h1 class="text-5xl font-serif mb-16 tracking-widest">
+            Clairé
+        </h1>
+
+        <h2 class="text-lg mb-10 tracking-widest">
+            LOG IN
+        </h2>
+
+        <div class="mb-8">
+            <label class="block text-xs mb-2">
+                USERNAME
+            </label>
+
+            <input type="text" id="username" class="w-full border-b border-black pb-2 focus:outline-none">
+        </div>
+
+        <div class="mb-8">      
+            <label class="block text-xs mb-2">
+                PASSWORD
+            </label>
+
+            <input type="password" id="password" class="w-full border-b border-black pb-2 focus:outline-none">
+        </div>
+
+        <button onclick="login()" class="w-full bg-black py-4 tracking-widest text-sm text-white">
+            <a href="home.html">LOG IN</a>
+        </button>
+
+        <p class="mt-8 text-xs tracking-widest text-stone-500 ml-11">
+            DON'T HAVE AN ACCOUNT?
+            <a href="register.html" class="text-xs tracking-widest underline text-black">
+            CREATE ACCOUNT
+        </a>
+        </p>
+    </div>
+
+    <div class="flex justify-end">
+        <img src="https://i.pinimg.com/webp85/1200x/e9/01/e3/e901e3532185c896177509f08deab7a0.webp" class="w-1/2 h-screen object-cover -mt-138" alt="">
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>

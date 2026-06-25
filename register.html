@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Clairé</title>
+</head>
+
+<body class="bg-white min-h-screen">
+
+    <div class="max-w-sm ml-24 pt-24">
+        <h1 class="text-5xl font-serif mb-16 tracking-widest">
+            Clairé
+        </h1>
+
+        <h2 class="text-lg mb-10 tracking-widest">
+            REGISTER
+        </h2>
+
+        <div class="mb-8">
+            <label class="block text-xs mb-2">
+                USERNAME
+            </label>
+
+            <input type="text" id="username" class="w-full border-b border-black pb-2 focus:outline-none">
+        </div>
+
+        <div class="mb-8">
+            <label class="block text-xs mb-2">
+                PASSWORD
+            </label>
+
+            <input type="password" id="password" class="w-full border-b border-black pb-2 focus:outline-none">
+        </div>
+
+        <button onclick="register()" class="w-full bg-black py-4 tracking-widest text-sm text-white">
+            REGISTER
+        </button>
+
+        <p class="mt-8 text-xs tracking-widest text-stone-500 ml-19">
+            ALREADY HAVE AN ACCOUNT?
+            <a href="login.html" class="text-xs tracking-widest underline text-black">
+                LOGIN
+            </a>
+        </p>
+    </div>
+
+    <div class="flex justify-end">
+        <img src="https://i.pinimg.com/736x/3a/b2/00/3ab2007e34f0d692ec3df88e3f297545.jpg"
+            class="w-1/2 h-screen object-cover -mt-138" alt="">
+    </div>
+
+    <script src="register.js"></script>
+
+    
+</body>
+
+</html>
