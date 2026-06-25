@@ -9,9 +9,9 @@ let from = params.get("from");
 
 document.getElementById("product").onclick = function () {
 
-    if (from == "landing") {
+    if (from == "index") {
 
-        location.href = "landing.html#produk";
+        location.href = "index.html#produk";
 
     }
     else {
@@ -24,7 +24,7 @@ document.getElementById("product").onclick = function () {
 
 function tambahKeKeranjang(produk) {
 
-    if (from == "landing") {
+    if (from == "index") {
 
         alert("Login dulu untuk memasukkan keranjang!");
 
@@ -77,7 +77,7 @@ function tambahKeKeranjang(produk) {
 
 function beliProduk() {
 
-    if (from == "landing") {
+    if (from == "index") {
 
         alert("Login dulu untuk membeli!");
 
@@ -248,9 +248,9 @@ SIMILAR PRODUCTS
 
 
         document.getElementById("back").onclick = function () {
-            if (from == "landing") {
+            if (from == "index") {
 
-                location.href = "landing.html";
+                location.href = "index.html";
 
             }
             else {
